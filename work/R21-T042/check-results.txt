@@ -1,0 +1,9 @@
+FAIL  success: libwyag init exits 0 and creates .git  rc=0 err=
+PASS  success: libwyag add exits 0  rc=0 err=
+PASS  success: libwyag status exits 0 inside a repo  rc=0 err=
+FAIL  state: index entries match Git CLI  git='100644 4a58007052a65fbc2fc3f910f2855f45a4058e74 0\tnotes.txt' wyag=''
+PASS  state: blob hash of notes.txt matches Git CLI  git=4a58007052a65fbc2fc3f910f2855f45a4058e74 wyag=4a58007052a65fbc2fc3f910f2855f45a4058e74
+FAIL  state: only notes.txt is staged  expected=['notes.txt'] actual=[]
+FAIL  edge: libwyag status outside a repo exits non-zero  rc=0 err=
+PASS  native: make test exits 0  rc=0
+PASS  guard: at least one check ran  count=8

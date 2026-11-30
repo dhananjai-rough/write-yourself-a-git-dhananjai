@@ -1,0 +1,6 @@
+Python 3.14.8
+git version 2.54.0 (Apple Git-157)
+GNU Make 3.81
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131

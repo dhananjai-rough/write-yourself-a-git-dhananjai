@@ -1,0 +1,21 @@
+./wyag-tests.sh
+18 ./wyag-tests.sh working on /tmp/wyag-tests
+20 ./wyag-tests.sh Create repos
+24 ./wyag-tests.sh status
+31 ./wyag-tests.sh hash-object
+37 ./wyag-tests.sh hash-object -w
+46 ./wyag-tests.sh cat-file
+54 ./wyag-tests.sh cat-file with long hash
+62 ./wyag-tests.sh Create commit (git only, nothing is tested)
+86 ./wyag-tests.sh cat-file on commit object without indirection
+94 ./wyag-tests.sh cat-file on tree object redirected from commit
+102 ./wyag-tests.sh Add some directories and commits (git only, nothing is tested)
+131 ./wyag-tests.sh ls-tree
+139 ./wyag-tests.sh checkout
+Updated 3 paths from the index
+150 ./wyag-tests.sh rev-parse
+163 ./wyag-tests.sh ls-files
+179 ./wyag-tests.sh gitignore
+200 ./wyag-tests.sh THIS WAS A TRIUMPH
+201 ./wyag-tests.sh I'M MAKING A NOTE HERE
+202 ./wyag-tests.sh HUGE SUCCESS
