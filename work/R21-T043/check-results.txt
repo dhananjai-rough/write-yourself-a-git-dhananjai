@@ -1,0 +1,13 @@
+PASS  success: commit exits 0  rc=0 err=
+PASS  intended: HEAD still points to refs/heads/master  HEAD='ref: refs/heads/master'
+PASS  intended: master ref holds a 40-hex commit sha  sha='58288d26e96a24eff7005bbd81639e265571caa4'
+PASS  intended: Git CLI reads the commit with message 'first'  subject='first'
+FAIL  intended: git fsck accepts the repository  rc=128 err=error: bad index file sha1 signature
+fatal: index file corrupt
+PASS  unrelated: index unchanged by commit  index compared before and after commit
+PASS  success: detached commit exits 0  rc=0 err=
+PASS  intended: detached HEAD holds the new commit sha, not an empty line  HEAD='84586e90bbd637d07265ce8e43c58a7bbee075b3'
+PASS  intended: detached HEAD commit has message 'second'  subject='second'
+PASS  edge: commit outside a repo exits non-zero  rc=1 err=yourself-a-git/libwyag.py", line 196, in repo_find
+    raise Exception("No git directory.")
+Exception: No git directory.
