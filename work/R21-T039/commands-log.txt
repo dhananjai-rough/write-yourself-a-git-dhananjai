@@ -1,21 +1,21 @@
-$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp1ejz7c47/pass)
+$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmptqfaydi9/pass)
 exit=0
-run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.Rpp7xoPxyP
+run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.gjBj0xXZyg
 true
 true
 stub check ran
 run-checks: all steps passed
 
-$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp1ejz7c47/fail)
+$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmptqfaydi9/fail)
 exit=3
-run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.wMT6bq5z2V
+run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.2V2KQl1DYb
 true
 true
 stub check ran
 
-$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp1ejz7c47/make-fail)
+$ bash run-checks.sh  (root=/var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmptqfaydi9/make-fail)
 exit=2
-run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.yQRfYXsakk
+run-checks: temp dir /var/folders/25/6_5f1cbj3lz16px845y64fq80000gn/T/tmp.dvOfrTzDc9
 true
 false
 make: *** [test] Error 1
